@@ -1,3 +1,1 @@
-"# mfr-tribute-page" 
-"# mfr-survey-page" 
-"# mfr-survey-page" 
+"# mfr-tribute-page"
