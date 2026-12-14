@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Preferences Survey</title>
+</head>
+<body>
+     <h1 id="title">Food Preferences Survey</h1>
+
+       <p id="description">
+        Help us understand your food preferences completing this survey
+    </p>
+
+    <form id="survey-form">
+        <label id="name-label" for="name">Full Name:</label>
+        <input  id="name" type="text" name="name" placeholder="Enter your full name" required >
+<br>
+        <label id="email-label" for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required >
+<br>
+        <label id="number-label" for="number">Age:</label>
+        <input type="number" id="number" name="age" min="15" max="100" placeholder="Enter your age" >
+<br><br>
+        <label for="dropdown">How often do you eat at restaurants?</label>
+         <select id="dropdown" name="dropdown-res">
+            <option value="">Select an option</option>
+            <option value="daily">Every day</option>
+            <option value="weekly">Several times a week</option>
+            <option value="monthly">A few times a month</option>
+            <option value="rarely">Rarely</option>
+</select>
+<br>
+            <p>What is your favorite type of food?</p>
+<br>
+            <input type="radio" id="Spanish" name="favorite-food" value="Spanish">           
+             <label for="Spanish">Spanish</label>
+<br>
+             <input type="radio" id="italian" name="favorite-food" value="italian">           
+             <label for="italian">Italian</label>
+<br>
+              <input type="radio" id="asian" name="favorite-food" value="asian">
+              <label for="asian">Asian</label>
+<br>
+              <input type="radio" id="arabic" name="favorite-food" value="arabic">
+             <label for="arabic">Arabic</label>
+<br>
+
+
+             <p>Which types of food do you enjoy? (You can sellect more than one)</p>
+<br>
+        <input type="checkbox" id="pizza" name="food-types" value="pizza">
+        <label for="pizza">Pizza</label>
+<br>
+        <input type="checkbox" id="burgers" name="food-types" value="burgers">
+        <label for="burgers">Burgers</label>
+<br>
+        <input type="checkbox" id="seafood" name="food-types" value="seafood">
+        <label for="seafood">Seafood</label>
+<br>
+        <input type="checkbox" id="desserts" name="food-types" value="desserts">
+        <label for="desserts">Desserts</label>
+<br><br>
+         <label for="comments">Tell us how we can improve our service</label><br><br>
+         <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Write here..." ></textarea>
+   <br>  <br>
+
+        
+
+        <button type="submit" id="submit">Submit Survey</button>
+    </form>
+</body>
+</html>
